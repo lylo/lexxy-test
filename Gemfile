@@ -18,7 +18,7 @@ gem "stimulus-rails"
 gem "jbuilder"
 
 
-gem 'lexxy', '~> 0.1.3.beta' # Need to specify the version since it's a pre-release
+gem 'lexxy', '~> 0.1.6.beta' # Need to specify the version since it's a pre-release
 
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
